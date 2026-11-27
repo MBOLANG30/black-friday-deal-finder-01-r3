@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — 73 real deals, checked tonight</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b91c1c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='white' text-anchor='middle'%3EBF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">BF</span>
+    <div>
+      <h1>Black Friday Deal Finder</h1>
+      <p class="tagline">Real deals, checked deal by deal — no inflated list prices, no stale sales.</p>
+    </div>
+  </div>
+  <div class="checked-badge" id="checked-badge">Prices checked 14:07 UTC 27 Nov</div>
+</header>
+
+<section class="stats" id="stats" aria-label="Finder totals"></section>
+
+<nav class="controls" aria-label="Search and filters">
+  <input id="q" type="search" placeholder="Search a product, e.g. airpods…" autocomplete="off" aria-label="Search deals">
+  <select id="category" aria-label="Filter by category"></select>
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="minpct" aria-label="Filter by minimum discount">
+    <option value="0">Any discount</option>
+    <option value="25">25% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="signal" aria-label="Filter by signal">
+    <option value="">Any signal</option>
+    <option value="new-low">New low only</option>
+    <option value="strong">Strong deals</option>
+    <option value="routine">Routine cuts</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="save">Biggest saving first</option>
+    <option value="pct">Biggest % off first</option>
+    <option value="price-asc">Lowest price first</option>
+    <option value="price-desc">Highest price first</option>
+    <option value="name">Name A–Z</option>
+  </select>
+</nav>
+
+<p class="countline" id="countline"></p>
+
+<main id="board" class="board"></main>
+<main id="detail" class="detail" hidden></main>
+
+<footer class="foot">
+  <p>Every price was read on 27 Nov 2026 from a named deals source (The Verge, CNN Underscored, USA TODAY, Popular Science, Tom&rsquo;s Guide) — each deal cites its source. Prices are a snapshot, not a live feed: the header shows exactly when they were checked. Store links open the product search at that store. Monthly prices are per month for the stated term.</p>
+  <p class="method">How a deal earns its signal: <b>NEW LOW</b> — a source names it the lowest price tracked so far. <b>STRONG</b> — a real, well-evidenced cut. <b>ROUTINE</b> — a small cut on a rarely discounted item. Nothing here carries an inflated list price.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
